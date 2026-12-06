@@ -1,0 +1,20 @@
+1)Mobile Food Ordering Application
+2)Android Projects on Budget Planner
+3)Android Projects on College Result Analysis
+4)Android Projects on Location Based Alarm
+5)Android Projects on Online Examination System For Android
+6)Android Projects on online shopping
+7)Android Projects on Tollgate Payment system in android
+8)Android Projects on Travel Guide Abstraction
+9)calories calculator mobile app
+10)customer and realtionship management
+11)Android Projects on Student Attendance Tracking System
+12)stay safe 
+13)Qr otp based banking system
+14)Bug tracking sytem in companies
+15)Android Projects on Multi-User Mobile Bluetooth Two-Way Text Chat
+16)Android OCR Snap & Share Application
+17) Android Paper Free Document Sharing App Project
+18)online exam results
+19)Hospital management system
+20) Mobile Attendance System Project
